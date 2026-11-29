@@ -1,0 +1,3 @@
+-r requirements-encoders.txt
+timm>=1.0,<2
+open-clip-torch>=2.24,<4

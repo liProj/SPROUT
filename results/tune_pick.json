@@ -1,0 +1,10 @@
+{
+ "tag": "siglip_b16_224__leaf",
+ "frac": 0.5,
+ "rounds": 3,
+ "C": 3.0,
+ "keep": 0.9,
+ "kappa": 8.0,
+ "wsup": 5.0,
+ "val_acc": 87.09
+}

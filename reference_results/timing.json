@@ -1,0 +1,13 @@
+{
+ "view_s": 0.04291114956140518,
+ "encoder_s": 0.0018994444981217384,
+ "adapt_total_s": 0.1773700714111328,
+ "n_pool": 3063,
+ "n_query": 3043,
+ "per_image_s": 0.044868881956803004,
+ "gpu": "NVIDIA GB10",
+ "lucid_gpt_s": 2.68,
+ "lucid_gpt_usd": 0.00575,
+ "lucid_qwen_s": 3.93,
+ "lucid_qwen_usd": 0.00338
+}

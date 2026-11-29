@@ -1,0 +1,281 @@
+ds,k,seed,step,n,acc
+neem,1,620,"prior, all pool",3063,72.80444009141365
+neem,1,620,"prior, confident half",1532,87.85900783289817
+neem,1,620,posterior prototypes,3063,82.46816846229187
+neem,1,620,round 1 training set,2752,86.22819767441861
+neem,1,620,round 2 training set,2753,87.32292045041773
+neem,1,620,round 3 training set,2753,88.19469669451507
+neem,1,620,final head,3063,85.21057786483838
+neem,1,621,"prior, all pool",3063,72.80444009141365
+neem,1,621,"prior, confident half",1532,87.85900783289817
+neem,1,621,posterior prototypes,3063,82.10904342148221
+neem,1,621,round 1 training set,2753,85.39774791136942
+neem,1,621,round 2 training set,2752,86.15552325581395
+neem,1,621,round 3 training set,2752,86.88226744186046
+neem,1,621,final head,3063,84.1005550114267
+neem,1,622,"prior, all pool",3063,72.80444009141365
+neem,1,622,"prior, confident half",1532,87.85900783289817
+neem,1,622,posterior prototypes,3063,82.66405484818804
+neem,1,622,round 1 training set,2754,86.02033405954974
+neem,1,622,round 2 training set,2754,87.07334785766159
+neem,1,622,round 3 training set,2753,87.75880857246639
+neem,1,622,final head,3063,84.81880509304604
+neem,1,623,"prior, all pool",3063,72.80444009141365
+neem,1,623,"prior, confident half",1532,87.85900783289817
+neem,1,623,posterior prototypes,3063,82.239634345413
+neem,1,623,round 1 training set,2753,85.94260806393027
+neem,1,623,round 2 training set,2754,86.8554829339143
+neem,1,623,round 3 training set,2754,87.58169934640523
+neem,1,623,final head,3063,84.85145282402873
+neem,1,624,"prior, all pool",3063,72.80444009141365
+neem,1,624,"prior, confident half",1532,87.85900783289817
+neem,1,624,posterior prototypes,3063,82.56611165523996
+neem,1,624,round 1 training set,2752,86.66424418604652
+neem,1,624,round 2 training set,2753,87.79513258263712
+neem,1,624,round 3 training set,2753,88.55793679622231
+neem,1,624,final head,3063,85.37381651975188
+neem,3,620,"prior, all pool",3063,72.80444009141365
+neem,3,620,"prior, confident half",1532,87.85900783289817
+neem,3,620,posterior prototypes,3063,82.50081619327456
+neem,3,620,round 1 training set,2745,86.22950819672131
+neem,3,620,round 2 training set,2745,87.10382513661202
+neem,3,620,round 3 training set,2745,87.75956284153006
+neem,3,620,final head,3063,84.88410055501141
+neem,3,621,"prior, all pool",3063,72.80444009141365
+neem,3,621,"prior, confident half",1532,87.85900783289817
+neem,3,621,posterior prototypes,3063,82.0437479595168
+neem,3,621,round 1 training set,2745,85.46448087431693
+neem,3,621,round 2 training set,2746,86.52585579024034
+neem,3,621,round 3 training set,2746,87.39985433357612
+neem,3,621,final head,3063,85.0799869409076
+neem,3,622,"prior, all pool",3063,72.80444009141365
+neem,3,622,"prior, confident half",1532,87.85900783289817
+neem,3,622,posterior prototypes,3063,82.239634345413
+neem,3,622,round 1 training set,2745,86.44808743169399
+neem,3,622,round 2 training set,2745,87.57741347905282
+neem,3,622,round 3 training set,2746,88.23743627093955
+neem,3,622,final head,3063,85.47175971269996
+neem,3,623,"prior, all pool",3063,72.80444009141365
+neem,3,623,"prior, confident half",1532,87.85900783289817
+neem,3,623,posterior prototypes,3063,82.2069866144303
+neem,3,623,round 1 training set,2745,85.31876138433515
+neem,3,623,round 2 training set,2747,86.63997087732072
+neem,3,623,round 3 training set,2746,87.5455207574654
+neem,3,623,final head,3063,84.36173685928829
+neem,3,624,"prior, all pool",3063,72.80444009141365
+neem,3,624,"prior, confident half",1532,87.85900783289817
+neem,3,624,posterior prototypes,3063,83.70878223963435
+neem,3,624,round 1 training set,2745,87.83242258652095
+neem,3,624,round 2 training set,2745,89.03460837887067
+neem,3,624,round 3 training set,2747,89.62504550418639
+neem,3,624,final head,3063,87.0062030688867
+neem,5,620,"prior, all pool",3063,72.80444009141365
+neem,5,620,"prior, confident half",1532,87.85900783289817
+neem,5,620,posterior prototypes,3063,82.99053215801501
+neem,5,620,round 1 training set,2736,86.9517543859649
+neem,5,620,round 2 training set,2739,88.13435560423513
+neem,5,620,round 3 training set,2738,89.11614317019723
+neem,5,620,final head,3063,86.81031668299053
+neem,5,621,"prior, all pool",3063,72.80444009141365
+neem,5,621,"prior, confident half",1532,87.85900783289817
+neem,5,621,posterior prototypes,3063,80.90107737512243
+neem,5,621,round 1 training set,2737,85.05663134819144
+neem,5,621,round 2 training set,2737,86.40847643405188
+neem,5,621,round 3 training set,2738,87.39956172388604
+neem,5,621,final head,3063,84.68821416911526
+neem,5,622,"prior, all pool",3063,72.80444009141365
+neem,5,622,"prior, confident half",1532,87.85900783289817
+neem,5,622,posterior prototypes,3063,83.54554358472086
+neem,5,622,round 1 training set,2738,87.21694667640614
+neem,5,622,round 2 training set,2740,88.35766423357664
+neem,5,622,round 3 training set,2740,89.27007299270073
+neem,5,622,final head,3063,86.74502122102514
+neem,5,623,"prior, all pool",3063,72.80444009141365
+neem,5,623,"prior, confident half",1532,87.85900783289817
+neem,5,623,posterior prototypes,3063,82.0437479595168
+neem,5,623,round 1 training set,2737,85.64121300694191
+neem,5,623,round 2 training set,2739,87.00255567725446
+neem,5,623,round 3 training set,2739,88.02482657904345
+neem,5,623,final head,3063,84.75350963108063
+neem,5,624,"prior, all pool",3063,72.80444009141365
+neem,5,624,"prior, confident half",1532,87.85900783289817
+neem,5,624,posterior prototypes,3063,84.36173685928829
+neem,5,624,round 1 training set,2737,87.7237851662404
+neem,5,624,round 2 training set,2738,88.89700511322133
+neem,5,624,round 3 training set,2738,89.95617238860481
+neem,5,624,final head,3063,87.39797584067908
+neem,10,620,"prior, all pool",3063,72.80444009141365
+neem,10,620,"prior, confident half",1532,87.85900783289817
+neem,10,620,posterior prototypes,3063,82.69670257917075
+neem,10,620,round 1 training set,2718,86.38704930095659
+neem,10,620,round 2 training set,2719,87.89996322177271
+neem,10,620,round 3 training set,2719,89.0400882677455
+neem,10,620,final head,3063,86.61443029709434
+neem,10,621,"prior, all pool",3063,72.80444009141365
+neem,10,621,"prior, confident half",1532,87.85900783289817
+neem,10,621,posterior prototypes,3063,79.79105452171073
+neem,10,621,round 1 training set,2721,83.24145534729878
+neem,10,621,round 2 training set,2720,84.41176470588235
+neem,10,621,round 3 training set,2719,85.39904376609047
+neem,10,621,final head,3063,82.69670257917075
+neem,10,622,"prior, all pool",3063,72.80444009141365
+neem,10,622,"prior, confident half",1532,87.85900783289817
+neem,10,622,posterior prototypes,3063,82.37022526934378
+neem,10,622,round 1 training set,2718,86.01913171449596
+neem,10,622,round 2 training set,2721,87.35758912164646
+neem,10,622,round 3 training set,2721,88.42337375964718
+neem,10,622,final head,3063,85.53705517466537
+neem,10,623,"prior, all pool",3063,72.80444009141365
+neem,10,623,"prior, confident half",1532,87.85900783289817
+neem,10,623,posterior prototypes,3063,77.37512242899118
+neem,10,623,round 1 training set,2717,80.49319101950681
+neem,10,623,round 2 training set,2719,81.4637734461199
+neem,10,623,round 3 training set,2719,82.01544685546158
+neem,10,623,final head,3063,79.43192948090108
+neem,10,624,"prior, all pool",3063,72.80444009141365
+neem,10,624,"prior, confident half",1532,87.85900783289817
+neem,10,624,posterior prototypes,3063,85.24322559582109
+neem,10,624,round 1 training set,2720,88.41911764705883
+neem,10,624,round 2 training set,2720,89.63235294117648
+neem,10,624,round 3 training set,2719,90.7686649503494
+neem,10,624,final head,3063,88.08357819131571
+tulsi,1,620,"prior, all pool",823,65.85662211421628
+tulsi,1,620,"prior, confident half",412,83.00970873786407
+tulsi,1,620,posterior prototypes,823,85.05467800729039
+tulsi,1,620,round 1 training set,737,89.95929443690638
+tulsi,1,620,round 2 training set,737,91.99457259158751
+tulsi,1,620,round 3 training set,737,93.2157394843962
+tulsi,1,620,final head,823,91.25151883353585
+tulsi,1,621,"prior, all pool",823,65.85662211421628
+tulsi,1,621,"prior, confident half",412,83.00970873786407
+tulsi,1,621,posterior prototypes,823,85.29769137302551
+tulsi,1,621,round 1 training set,738,90.78590785907859
+tulsi,1,621,round 2 training set,735,92.65306122448979
+tulsi,1,621,round 3 training set,736,94.42934782608695
+tulsi,1,621,final head,823,92.2235722964763
+tulsi,1,622,"prior, all pool",823,65.85662211421628
+tulsi,1,622,"prior, confident half",412,83.00970873786407
+tulsi,1,622,posterior prototypes,823,84.69015795868773
+tulsi,1,622,round 1 training set,737,90.09497964721845
+tulsi,1,622,round 2 training set,738,92.41192411924119
+tulsi,1,622,round 3 training set,736,93.88586956521739
+tulsi,1,622,final head,823,92.2235722964763
+tulsi,1,623,"prior, all pool",823,65.85662211421628
+tulsi,1,623,"prior, confident half",412,83.00970873786407
+tulsi,1,623,posterior prototypes,823,85.41919805589308
+tulsi,1,623,round 1 training set,738,90.37940379403794
+tulsi,1,623,round 2 training set,736,92.3913043478261
+tulsi,1,623,round 3 training set,737,93.35142469470827
+tulsi,1,623,final head,823,91.00850546780073
+tulsi,1,624,"prior, all pool",823,65.85662211421628
+tulsi,1,624,"prior, confident half",412,83.00970873786407
+tulsi,1,624,posterior prototypes,823,85.05467800729039
+tulsi,1,624,round 1 training set,736,89.94565217391305
+tulsi,1,624,round 2 training set,736,91.71195652173914
+tulsi,1,624,round 3 training set,736,92.66304347826086
+tulsi,1,624,final head,823,90.15795868772783
+tulsi,3,620,"prior, all pool",823,65.85662211421628
+tulsi,3,620,"prior, confident half",412,83.00970873786407
+tulsi,3,620,posterior prototypes,823,87.12029161603888
+tulsi,3,620,round 1 training set,728,91.75824175824175
+tulsi,3,620,round 2 training set,728,93.26923076923077
+tulsi,3,620,round 3 training set,729,94.51303155006858
+tulsi,3,620,final head,823,91.73754556500607
+tulsi,3,621,"prior, all pool",823,65.85662211421628
+tulsi,3,621,"prior, confident half",412,83.00970873786407
+tulsi,3,621,posterior prototypes,823,86.63426488456865
+tulsi,3,621,round 1 training set,729,92.04389574759945
+tulsi,3,621,round 2 training set,729,92.86694101508917
+tulsi,3,621,round 3 training set,728,94.36813186813187
+tulsi,3,621,final head,823,92.10206561360876
+tulsi,3,622,"prior, all pool",823,65.85662211421628
+tulsi,3,622,"prior, confident half",412,83.00970873786407
+tulsi,3,622,posterior prototypes,823,86.14823815309842
+tulsi,3,622,round 1 training set,730,90.95890410958904
+tulsi,3,622,round 2 training set,729,93.68998628257887
+tulsi,3,622,round 3 training set,729,95.47325102880659
+tulsi,3,622,final head,823,93.92466585662211
+tulsi,3,623,"prior, all pool",823,65.85662211421628
+tulsi,3,623,"prior, confident half",412,83.00970873786407
+tulsi,3,623,posterior prototypes,823,86.39125151883353
+tulsi,3,623,round 1 training set,730,91.64383561643835
+tulsi,3,623,round 2 training set,728,93.4065934065934
+tulsi,3,623,round 3 training set,729,95.19890260631001
+tulsi,3,623,final head,823,93.19562575941677
+tulsi,3,624,"prior, all pool",823,65.85662211421628
+tulsi,3,624,"prior, confident half",412,83.00970873786407
+tulsi,3,624,posterior prototypes,823,87.48481166464155
+tulsi,3,624,round 1 training set,731,91.92886456908344
+tulsi,3,624,round 2 training set,729,94.78737997256516
+tulsi,3,624,round 3 training set,729,97.39368998628258
+tulsi,3,624,final head,823,96.11178614823815
+tulsi,5,620,"prior, all pool",823,65.85662211421628
+tulsi,5,620,"prior, confident half",412,83.00970873786407
+tulsi,5,620,posterior prototypes,823,88.33535844471446
+tulsi,5,620,round 1 training set,721,92.6490984743412
+tulsi,5,620,round 2 training set,720,94.16666666666667
+tulsi,5,620,round 3 training set,722,95.84487534626038
+tulsi,5,620,final head,823,94.04617253948967
+tulsi,5,621,"prior, all pool",823,65.85662211421628
+tulsi,5,621,"prior, confident half",412,83.00970873786407
+tulsi,5,621,posterior prototypes,823,88.69987849331713
+tulsi,5,621,round 1 training set,722,93.21329639889197
+tulsi,5,621,round 2 training set,721,95.28432732316227
+tulsi,5,621,round 3 training set,722,96.53739612188366
+tulsi,5,621,final head,823,94.53219927095991
+tulsi,5,622,"prior, all pool",823,65.85662211421628
+tulsi,5,622,"prior, confident half",412,83.00970873786407
+tulsi,5,622,posterior prototypes,823,87.97083839611179
+tulsi,5,622,round 1 training set,723,92.80774550484094
+tulsi,5,622,round 2 training set,721,95.14563106796116
+tulsi,5,622,round 3 training set,721,97.78085991678225
+tulsi,5,622,final head,823,95.86877278250304
+tulsi,5,623,"prior, all pool",823,65.85662211421628
+tulsi,5,623,"prior, confident half",412,83.00970873786407
+tulsi,5,623,posterior prototypes,823,88.09234507897933
+tulsi,5,623,round 1 training set,722,92.65927977839335
+tulsi,5,623,round 2 training set,721,94.03606102635229
+tulsi,5,623,round 3 training set,721,95.83911234396672
+tulsi,5,623,final head,823,94.65370595382745
+tulsi,5,624,"prior, all pool",823,65.85662211421628
+tulsi,5,624,"prior, confident half",412,83.00970873786407
+tulsi,5,624,posterior prototypes,823,88.45686512758202
+tulsi,5,624,round 1 training set,723,92.9460580912863
+tulsi,5,624,round 2 training set,721,95.00693481276005
+tulsi,5,624,round 3 training set,721,97.78085991678225
+tulsi,5,624,final head,823,95.74726609963548
+tulsi,10,620,"prior, all pool",823,65.85662211421628
+tulsi,10,620,"prior, confident half",412,83.00970873786407
+tulsi,10,620,posterior prototypes,823,91.3730255164034
+tulsi,10,620,round 1 training set,702,95.72649572649573
+tulsi,10,620,round 2 training set,701,97.8601997146933
+tulsi,10,620,round 3 training set,701,99.14407988587732
+tulsi,10,620,final head,823,96.23329283110571
+tulsi,10,621,"prior, all pool",823,65.85662211421628
+tulsi,10,621,"prior, confident half",412,83.00970873786407
+tulsi,10,621,posterior prototypes,823,91.49453219927096
+tulsi,10,621,round 1 training set,703,95.7325746799431
+tulsi,10,621,round 2 training set,702,97.86324786324786
+tulsi,10,621,round 3 training set,700,98.85714285714286
+tulsi,10,621,final head,823,97.6913730255164
+tulsi,10,622,"prior, all pool",823,65.85662211421628
+tulsi,10,622,"prior, confident half",412,83.00970873786407
+tulsi,10,622,posterior prototypes,823,91.98055893074118
+tulsi,10,622,round 1 training set,707,96.03960396039604
+tulsi,10,622,round 2 training set,702,98.86039886039886
+tulsi,10,622,round 3 training set,701,99.71469329529245
+tulsi,10,622,final head,823,98.05589307411907
+tulsi,10,623,"prior, all pool",823,65.85662211421628
+tulsi,10,623,"prior, confident half",412,83.00970873786407
+tulsi,10,623,posterior prototypes,823,90.27946537059537
+tulsi,10,623,round 1 training set,704,94.74431818181817
+tulsi,10,623,round 2 training set,703,96.8705547652916
+tulsi,10,623,round 3 training set,702,98.29059829059828
+tulsi,10,623,final head,823,96.47630619684082
+tulsi,10,624,"prior, all pool",823,65.85662211421628
+tulsi,10,624,"prior, confident half",412,83.00970873786407
+tulsi,10,624,posterior prototypes,823,89.42891859052247
+tulsi,10,624,round 1 training set,703,94.31009957325746
+tulsi,10,624,round 2 training set,702,97.15099715099716
+tulsi,10,624,round 3 training set,701,98.5734664764622
+tulsi,10,624,final head,823,96.47630619684082
